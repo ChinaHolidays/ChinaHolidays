@@ -1,1 +1,2557 @@
-[{"date":"20270101","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":5},{"date":"20270102","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270103","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270104","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270105","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270106","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270107","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270108","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270109","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270110","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270111","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270112","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270113","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270114","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270115","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270116","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270117","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270118","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270119","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270120","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270121","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270122","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270123","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270124","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270125","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270126","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270127","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270128","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270129","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270130","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270131","descText":"法定工作日(法定调整上班)","stateNum":0,"stateText":"工作日","weekNum":7},{"date":"20270201","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270202","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270203","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270204","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270205","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":5},{"date":"20270206","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270207","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270208","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":1},{"date":"20270209","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":2},{"date":"20270210","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":3},{"date":"20270211","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":4},{"date":"20270212","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":5},{"date":"20270213","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270214","descText":"法定工作日(法定调整上班)","stateNum":0,"stateText":"工作日","weekNum":7},{"date":"20270215","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270216","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270217","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270218","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270219","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270220","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270221","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270222","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270223","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270224","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270225","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270226","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270227","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270228","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270301","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270302","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270303","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270304","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270305","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270306","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270307","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270308","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270309","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270310","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270311","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270312","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270313","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270314","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270315","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270316","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270317","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270318","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270319","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270320","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270321","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270322","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270323","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270324","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270325","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270326","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270327","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270328","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270329","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270330","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270331","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270401","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270402","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270403","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270404","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270405","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":1},{"date":"20270406","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270407","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270408","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270409","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270410","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270411","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270412","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270413","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270414","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270415","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270416","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270417","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270418","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270419","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270420","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270421","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270422","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270423","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270424","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270425","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270426","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270427","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270428","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270429","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270430","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270501","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270502","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270503","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":1},{"date":"20270504","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":2},{"date":"20270505","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":3},{"date":"20270506","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270507","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270508","descText":"法定工作日(法定调整上班)","stateNum":0,"stateText":"工作日","weekNum":6},{"date":"20270509","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270510","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270511","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270512","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270513","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270514","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270515","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270516","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270517","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270518","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270519","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270520","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270521","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270522","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270523","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270524","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270525","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270526","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270527","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270528","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270529","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270530","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270531","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270601","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270602","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270603","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270604","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270605","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270606","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270607","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270608","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270609","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":3},{"date":"20270610","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270611","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270612","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270613","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270614","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270615","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270616","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270617","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270618","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270619","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270620","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270621","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270622","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270623","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270624","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270625","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270626","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270627","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270628","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270629","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270630","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270701","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270702","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270703","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270704","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270705","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270706","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270707","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270708","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270709","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270710","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270711","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270712","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270713","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270714","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270715","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270716","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270717","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270718","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270719","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270720","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270721","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270722","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270723","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270724","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270725","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270726","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270727","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270728","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270729","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270730","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270731","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270801","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270802","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270803","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270804","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270805","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270806","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270807","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270808","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270809","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270810","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270811","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270812","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270813","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270814","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270815","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270816","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270817","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270818","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270819","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270820","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270821","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270822","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270823","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270824","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270825","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270826","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270827","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270828","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270829","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270830","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270831","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270901","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270902","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270903","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270904","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270905","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270906","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270907","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270908","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270909","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270910","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270911","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270912","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270913","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270914","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270915","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":3},{"date":"20270916","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270917","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270918","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270919","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20270920","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270921","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270922","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270923","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20270924","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20270925","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20270926","descText":"法定工作日(法定调整上班)","stateNum":0,"stateText":"工作日","weekNum":7},{"date":"20270927","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20270928","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20270929","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20270930","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271001","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":5},{"date":"20271002","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271003","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271004","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":1},{"date":"20271005","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":2},{"date":"20271006","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":3},{"date":"20271007","descText":"法定休息日(法定节假日)","stateNum":1,"stateText":"休息日","weekNum":4},{"date":"20271008","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271009","descText":"法定工作日(法定调整上班)","stateNum":0,"stateText":"工作日","weekNum":6},{"date":"20271010","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271011","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271012","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271013","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271014","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271015","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271016","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271017","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271018","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271019","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271020","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271021","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271022","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271023","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271024","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271025","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271026","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271027","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271028","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271029","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271030","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271031","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271101","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271102","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271103","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271104","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271105","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271106","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271107","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271108","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271109","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271110","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271111","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271112","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271113","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271114","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271115","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271116","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271117","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271118","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271119","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271120","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271121","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271122","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271123","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271124","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271125","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271126","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271127","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271128","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271129","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271130","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271201","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271202","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271203","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271204","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271205","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271206","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271207","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271208","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271209","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271210","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271211","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271212","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271213","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271214","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271215","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271216","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271217","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271218","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271219","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271220","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271221","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271222","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271223","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271224","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5},{"date":"20271225","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":6},{"date":"20271226","descText":"正常休息日(周末)","stateNum":1,"stateText":"休息日","weekNum":7},{"date":"20271227","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":1},{"date":"20271228","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":2},{"date":"20271229","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":3},{"date":"20271230","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":4},{"date":"20271231","descText":"正常工作日","stateNum":0,"stateText":"工作日","weekNum":5}]
+[
+  {
+    "date": "20270101",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270102",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270103",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270104",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270105",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270106",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270107",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270108",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270109",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270110",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270111",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270112",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270113",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270114",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270115",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270116",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270117",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270118",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270119",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270120",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270121",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270122",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270123",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270124",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270125",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270126",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270127",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270128",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270129",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270130",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270131",
+    "descText": "法定工作日(法定调整上班)",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270201",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270202",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270203",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270204",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270205",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270206",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270207",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270208",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270209",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270210",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270211",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270212",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270213",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270214",
+    "descText": "法定工作日(法定调整上班)",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270215",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270216",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270217",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270218",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270219",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270220",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270221",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270222",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270223",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270224",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270225",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270226",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270227",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270228",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270301",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270302",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270303",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270304",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270305",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270306",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270307",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270308",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270309",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270310",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270311",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270312",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270313",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270314",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270315",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270316",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270317",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270318",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270319",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270320",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270321",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270322",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270323",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270324",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270325",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270326",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270327",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270328",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270329",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270330",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270331",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270401",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270402",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270403",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270404",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270405",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270406",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270407",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270408",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270409",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270410",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270411",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270412",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270413",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270414",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270415",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270416",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270417",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270418",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270419",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270420",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270421",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270422",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270423",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270424",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270425",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270426",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270427",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270428",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270429",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270430",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270501",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270502",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270503",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270504",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270505",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270506",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270507",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270508",
+    "descText": "法定工作日(法定调整上班)",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270509",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270510",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270511",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270512",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270513",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270514",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270515",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270516",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270517",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270518",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270519",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270520",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270521",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270522",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270523",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270524",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270525",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270526",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270527",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270528",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270529",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270530",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270531",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270601",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270602",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270603",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270604",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270605",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270606",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270607",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270608",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270609",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270610",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270611",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270612",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270613",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270614",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270615",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270616",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270617",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270618",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270619",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270620",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270621",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270622",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270623",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270624",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270625",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270626",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270627",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270628",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270629",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270630",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270701",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270702",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270703",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270704",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270705",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270706",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270707",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270708",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270709",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270710",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270711",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270712",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270713",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270714",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270715",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270716",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270717",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270718",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270719",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270720",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270721",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270722",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270723",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270724",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270725",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270726",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270727",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270728",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270729",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270730",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270731",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270801",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270802",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270803",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270804",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270805",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270806",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270807",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270808",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270809",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270810",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270811",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270812",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270813",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270814",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270815",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270816",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270817",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270818",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270819",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270820",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270821",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270822",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270823",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270824",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270825",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270826",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270827",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270828",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270829",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270830",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270831",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270901",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270902",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270903",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270904",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270905",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270906",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270907",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270908",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270909",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270910",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270911",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270912",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270913",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270914",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270915",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270916",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270917",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270918",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270919",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270920",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270921",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270922",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270923",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20270924",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20270925",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20270926",
+    "descText": "法定工作日(法定调整上班)",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 7
+  },
+  {
+    "date": "20270927",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20270928",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20270929",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20270930",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271001",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271002",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271003",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271004",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271005",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271006",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271007",
+    "descText": "法定休息日(法定节假日)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271008",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271009",
+    "descText": "法定工作日(法定调整上班)",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271010",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271011",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271012",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271013",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271014",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271015",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271016",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271017",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271018",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271019",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271020",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271021",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271022",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271023",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271024",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271025",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271026",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271027",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271028",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271029",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271030",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271031",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271101",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271102",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271103",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271104",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271105",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271106",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271107",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271108",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271109",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271110",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271111",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271112",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271113",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271114",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271115",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271116",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271117",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271118",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271119",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271120",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271121",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271122",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271123",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271124",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271125",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271126",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271127",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271128",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271129",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271130",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271201",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271202",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271203",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271204",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271205",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271206",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271207",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271208",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271209",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271210",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271211",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271212",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271213",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271214",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271215",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271216",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271217",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271218",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271219",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271220",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271221",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271222",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271223",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271224",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  },
+  {
+    "date": "20271225",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 6
+  },
+  {
+    "date": "20271226",
+    "descText": "正常休息日(周末)",
+    "stateNum": 1,
+    "stateText": "休息日",
+    "weekNum": 7
+  },
+  {
+    "date": "20271227",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 1
+  },
+  {
+    "date": "20271228",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 2
+  },
+  {
+    "date": "20271229",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 3
+  },
+  {
+    "date": "20271230",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 4
+  },
+  {
+    "date": "20271231",
+    "descText": "正常工作日",
+    "stateNum": 0,
+    "stateText": "工作日",
+    "weekNum": 5
+  }
+]
